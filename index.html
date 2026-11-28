@@ -17,7 +17,7 @@
     <a class="brand" href="#top" aria-label="Cominova home"><span class="brand-mark">C<span>✳</span></span><span>COMI<span class="brand-light">NOVA</span><small>COMIC TRINOVA</small></span></a>
     <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"><i></i><i></i></button>
     <nav class="main-nav" aria-label="Navigasi utama">
-      <a href="#about">About</a><a href="#events">What's on</a><a href="#circles">Circles</a><a href="#gallery">Gallery</a><a href="#venue">Venue</a>
+      <a href="#about">About</a><a href="#events">What's on</a><a href="#circles">Circles</a><a href="#register">Daftar Booth</a><a href="#gallery">Gallery</a><a href="#venue">Venue</a>
       <a class="nav-ticket" href="#tickets">Get tickets <span>↗</span></a>
     </nav>
   </header>
@@ -84,8 +84,54 @@
       <p class="catalog-note">Contoh circle dan kategori diambil dari sampleworks yang tampil pada website awal. Daftar peserta resmi dapat diperbarui kemudian.</p>
     </section>
 
+
+    <section class="section register-section" id="register">
+      <div class="section-kicker">05 / JOIN THE CREATIVE MARKET</div>
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">YOUR WORK DESERVES A SPACE</p><h2>BRING YOUR<br><em>CIRCLE TO LIFE.</em></h2></div>
+        <p>Punya karya original, komik, ilustrasi, atau merchandise? Daftarkan circle-mu dan jadi bagian dari Cominova.</p>
+      </div>
+      <div class="register-layout">
+        <div class="register-aside">
+          <div class="register-stamp">CALLING<br>ALL<br>CREATORS <span>✳</span></div>
+          <h3>BUAT KARYAMU<br>LEBIH DIKENAL.</h3>
+          <p>Isi formulir pendaftaran awal. Tim Cominova dapat menghubungi kamu untuk informasi seleksi, ketersediaan booth, biaya, dan ketentuan teknis.</p>
+          <div class="register-facts"><div><span>EVENT</span><strong>15—16 May 2027</strong></div><div><span>VENUE</span><strong>ICE BSD, Tangerang</strong></div><div><span>OPEN FOR</span><strong>Artist · Circle · Indie Brand</strong></div></div>
+        </div>
+        <form class="registration-form" id="registration-form">
+          <div class="form-heading"><span>CREATOR APPLICATION</span><span>01 — 08</span></div>
+          <div class="form-row">
+            <label>Nama circle / brand <input name="circle" required maxlength="80" placeholder="Contoh: Your Circle Name"></label>
+            <label>Nama penanggung jawab <input name="person" required maxlength="80" placeholder="Nama lengkap"></label>
+          </div>
+          <div class="form-row">
+            <label>Email aktif <input type="email" name="email" required placeholder="nama@email.com"></label>
+            <label>Nomor WhatsApp <input type="tel" name="phone" required placeholder="08xxxxxxxxxx"></label>
+          </div>
+          <div class="form-row">
+            <label>Kategori karya
+              <select name="category" required>
+                <option value="">Pilih kategori</option><option>Illustration / Fanart</option><option>Original Art / Character</option><option>Doujinshi / Comic / Zine</option><option>Merchandise / Goods</option><option>Craft / Handmade</option><option>Other</option>
+              </select>
+            </label>
+            <label>Jenis booth yang diminati
+              <select name="booth" required>
+                <option value="">Pilih jenis booth</option><option>Single Circle</option><option>Shared / Joint Circle</option><option>Brand / Community Booth</option><option>Belum tahu, ingin konsultasi</option>
+              </select>
+            </label>
+          </div>
+          <label>Portofolio / media sosial <input name="portfolio" type="url" placeholder="https://instagram.com/username"></label>
+          <label>Ceritakan karya atau produk circle-mu <textarea name="description" rows="4" required maxlength="700" placeholder="Jenis karya, produk yang dijual, dan informasi singkat circle..."></textarea></label>
+          <label class="consent"><input type="checkbox" name="consent" required><span>Saya menyatakan informasi yang diberikan benar dan bersedia dihubungi oleh tim Cominova terkait pendaftaran booth/circle.</span></label>
+          <button class="btn btn-dark submit-registration" type="submit">Kirim pendaftaran awal <span>↗</span></button>
+          <p class="form-disclaimer">Form ini merupakan rancangan antarmuka. Pengiriman data belum tersambung ke server; hubungkan ke backend atau layanan formulir resmi sebelum digunakan untuk pendaftaran publik.</p>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
     <section class="gallery-section" id="gallery">
-      <div class="section section-gallery-inner"><div class="section-kicker light-kicker">05 / THE VIBE</div><div class="section-heading light-heading"><div><p class="eyebrow">A LITTLE PREVIEW</p><h2>CREATIVITY<br>IN <em>EVERY FORM.</em></h2></div><p>Potongan suasana kreatif Cominova. Setiap karya punya cerita, setiap kreator punya dunia.</p></div>
+      <div class="section section-gallery-inner"><div class="section-kicker light-kicker">06 / THE VIBE</div><div class="section-heading light-heading"><div><p class="eyebrow">A LITTLE PREVIEW</p><h2>CREATIVITY<br>IN <em>EVERY FORM.</em></h2></div><p>Potongan suasana kreatif Cominova. Setiap karya punya cerita, setiap kreator punya dunia.</p></div>
         <div class="gallery-grid">
           <div class="gallery-tile gallery-one"><span class="tile-label">01 / ILLUSTRATION</span><b>DRAW<br>YOUR<br>WORLD.</b><span class="tile-symbol">✳</span></div>
           <div class="gallery-tile gallery-two"><span class="tile-label">02 / COMICS</span><b>STORIES<br>LIVE HERE.</b><span class="tile-symbol">▤</span></div>
@@ -96,7 +142,7 @@
     </section>
 
     <section class="section venue-section" id="venue">
-      <div class="section-kicker">06 / FIND US</div><div class="venue-grid"><div><p class="eyebrow dark-eyebrow">SAVE THE LOCATION</p><h2>MEET YOU<br>AT <em>THE VENUE.</em></h2><p class="venue-desc">Dua hari penuh kreativitas di salah satu pusat pameran terbesar di Indonesia.</p><a class="btn btn-dark" href="https://maps.google.com/?q=ICE+BSD+City" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a></div>
+      <div class="section-kicker">07 / FIND US</div><div class="venue-grid"><div><p class="eyebrow dark-eyebrow">SAVE THE LOCATION</p><h2>MEET YOU<br>AT <em>THE VENUE.</em></h2><p class="venue-desc">Dua hari penuh kreativitas di salah satu pusat pameran terbesar di Indonesia.</p><a class="btn btn-dark" href="https://maps.google.com/?q=ICE+BSD+City" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a></div>
         <div class="venue-card"><div class="venue-graphic"><div class="map-grid"></div><div class="map-pin">✳</div><span class="map-label">ICE BSD CITY</span><span class="map-coord">TANGERANG · INDONESIA</span></div><div class="venue-details"><div><span>LOCATION</span><strong>ICE BSD, Tangerang Selatan</strong><small>Jl. BSD Grand Boulevard Raya No. 1, Pagedangan, Kabupaten Tangerang, Banten 15339</small></div><div><span>DATE & TIME</span><strong>15—16 May 2027</strong><small>10:00—19:00 WIB · Hall 6–10 (sesuai informasi awal)</small></div></div></div>
       </div>
     </section>

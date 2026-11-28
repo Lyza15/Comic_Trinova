@@ -2,3 +2,30 @@
 @media(max-width:900px){.hero{padding-left:7vw;padding-right:7vw}.hero-art{right:2%;opacity:.6;transform:scale(.82);transform-origin:right center}.hero-copy{max-width:600px}.section{padding-left:7vw;padding-right:7vw}.feature-grid{grid-template-columns:repeat(2,1fr)}.circle-grid{grid-template-columns:repeat(2,1fr)}.main-nav{gap:18px}.about-grid{gap:4vw}.hero-bottom{left:7vw;right:7vw}}
 @media(max-width:650px){.announcement{font-size:8px}.announcement-date{display:none}.site-header{height:66px;padding:0 6vw}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px}.menu-toggle i{width:22px;height:2px;background:#d8f36a;display:block}.main-nav{display:none;position:absolute;top:66px;left:0;right:0;background:#17132d;padding:20px 6vw 25px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #ffffff20}.main-nav.open{display:flex}.main-nav a{padding:13px 0;border-bottom:1px solid #ffffff15}.main-nav .nav-ticket{margin-top:13px;padding:13px 16px;text-align:center;border:0}.hero{min-height:720px;padding:75px 7vw 90px;align-items:flex-start}.hero h1{font-size:clamp(54px,14vw,78px);letter-spacing:-4px}.hero-lead{font-size:13px;max-width:340px}.hero-art{top:365px;right:4%;transform:scale(.62);transform-origin:top right;opacity:.8}.hero-meta{margin-top:38px;gap:15px}.hero-meta strong{font-size:14px}.hero-meta span{font-size:7px}.hero-bottom{bottom:20px}.ticker-track{justify-content:flex-start}.section{padding:75px 7vw}.section-kicker{margin-bottom:35px}.about-grid,.venue-grid,.contact-inner{grid-template-columns:1fr;gap:28px}.section h2{font-size:clamp(42px,12vw,60px);letter-spacing:-3px}.big-copy{font-size:18px}.feature-grid{margin-top:45px;gap:9px}.feature-card{min-height:220px;padding:17px}.feature-card h3{font-size:17px}.feature-card p{font-size:10px}.section-heading{display:block;margin-bottom:32px}.section-heading>p{margin-top:20px}.schedule{grid-template-columns:1fr}.event-row{grid-template-columns:80px 1fr;padding:17px;min-height:100px}.ticket-grid{grid-template-columns:1fr;gap:22px}.ticket-featured{transform:none;order:-1}.ticket-card ul{min-height:0}.catalog-tools{align-items:stretch;flex-direction:column}.search-box{width:100%}.filter-list{gap:6px}.filter{padding:8px 11px}.circle-grid{gap:9px}.circle-art{height:125px}.circle-meta{padding:12px}.circle-meta h3{font-size:14px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery-one{grid-row:auto}.gallery-four{grid-column:auto}.gallery-tile b{font-size:28px}.venue-details{grid-template-columns:1fr}.contact-section{padding:75px 7vw}.contact-section h2{font-size:58px}.footer{padding:45px 7vw 18px;grid-template-columns:1fr}.footer>p{justify-self:start}.footer-bottom{flex-wrap:wrap}.footer-bottom span:last-child{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Booth / circle registration */
+.register-section{background:#eae7df}
+.register-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:7vw;align-items:start}
+.register-aside{position:relative;padding-top:5px}
+.register-stamp{width:155px;height:155px;border-radius:50%;background:#d8f36a;display:grid;place-content:center;text-align:center;font:700 22px/.9 "Space Grotesk";transform:rotate(-9deg);box-shadow:8px 8px 0 #a78bfa;margin:0 0 35px 10px}
+.register-stamp span{font-size:24px;position:absolute;right:13px;top:15px;color:#8d70d9}
+.register-aside h3{font:700 25px/1.02 "Space Grotesk";letter-spacing:-1px;margin:0 0 13px}
+.register-aside>p{font-size:12px;line-height:1.8;color:#777383;max-width:310px}
+.register-facts{margin-top:30px;border-top:1px solid #d2cec5}
+.register-facts div{display:flex;flex-direction:column;gap:5px;padding:13px 0;border-bottom:1px solid #d2cec5}
+.register-facts span,.form-heading{font-size:8px;letter-spacing:1.5px;color:#927dc8;font-weight:800}
+.register-facts strong{font:600 13px "Space Grotesk"}
+.registration-form{background:#fffefa;border:1px solid #e1ddd4;border-radius:9px;padding:28px;box-shadow:0 18px 45px #17132d0a}
+.form-heading{display:flex;justify-content:space-between;padding-bottom:18px;margin-bottom:22px;border-bottom:1px solid #e9e5dd}
+.registration-form label{display:flex;flex-direction:column;gap:8px;font-size:10px;font-weight:800;color:#454052;margin-bottom:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.registration-form input:not([type=checkbox]),.registration-form select,.registration-form textarea{width:100%;border:1px solid #e2ded6;border-radius:5px;background:#fbfaf7;padding:12px 13px;font:400 11px "DM Sans";color:#17132d;outline:none;transition:border .2s,box-shadow .2s}
+.registration-form input:focus,.registration-form select:focus,.registration-form textarea:focus{border-color:#a78bfa;box-shadow:0 0 0 3px #a78bfa20}
+.registration-form textarea{resize:vertical;min-height:90px}
+.registration-form .consent{display:flex;flex-direction:row;align-items:flex-start;gap:10px;font-size:9px;line-height:1.6;font-weight:500;color:#777383}
+.consent input{accent-color:#8d70d9;margin-top:2px}
+.submit-registration{width:100%;border:0;cursor:pointer}
+.form-disclaimer{font-size:9px;line-height:1.6;color:#938d9b;margin:13px 0 0}
+.form-feedback{font-size:11px;line-height:1.6;margin-top:12px;color:#4f6920;font-weight:700}
+@media(max-width:900px){.register-layout{grid-template-columns:1fr;gap:30px}.register-aside{display:grid;grid-template-columns:160px 1fr;column-gap:22px;align-items:center}.register-stamp{grid-row:span 2;margin:0}.register-aside>p{margin-top:0}.register-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}
+@media(max-width:650px){.register-aside{display:block}.register-stamp{width:125px;height:125px;font-size:18px;margin:0 0 25px 8px}.register-facts{grid-template-columns:1fr}.registration-form{padding:19px}.form-row{grid-template-columns:1fr;gap:0}}

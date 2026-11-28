@@ -59,3 +59,15 @@ menuButton.addEventListener("click",()=>{
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
   nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");
 }));
+
+// Registration form: client-side validation and clear integration notice.
+const registrationForm = document.querySelector("#registration-form");
+if (registrationForm) {
+  registrationForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const feedback = document.querySelector("#form-feedback");
+    if (!registrationForm.reportValidity()) return;
+    feedback.textContent = "Form berhasil divalidasi di browser. Data belum terkirim ke panitia karena backend pendaftaran belum dihubungkan.";
+    feedback.scrollIntoView({behavior:"smooth", block:"nearest"});
+  });
+}
