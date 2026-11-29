@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <meta name="description" content="Konfirmasi pembayaran simulasi tiket Cominova 2027.">
+  <title>Konfirmasi Pembayaran — COMINOVA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="payment-page">
+  <header class="payment-header">
+    <a href="ticket.html" aria-label="Kembali ke pemesanan tiket"><img src="img/logo.png" alt="Cominova" width="160"></a>
+    <a class="payment-back-link" href="ticket.html#ticket-checkout">Kembali ke pemesanan</a>
+  </header>
+
+  <main class="payment-shell">
+    <p class="payment-eyebrow">PEMBAYARAN / 02</p>
+    <h1>Konfirmasi pembayaran</h1>
+    <p class="payment-intro">Periksa detail pesanan dan instruksi pembayaran simulasi berikut.</p>
+
+    <section class="payment-card confirmation-card" id="payment-confirmation">
+      <div class="confirmation-topline">
+        <div>
+          <span class="payment-label">METODE PEMBAYARAN</span>
+          <h2 id="confirmation-method">Memuat...</h2>
+        </div>
+        <span class="pending-badge">MENUNGGU PEMBAYARAN</span>
+      </div>
+
+      <div class="payment-instructions" id="payment-instructions"></div>
+
+      <dl class="payment-order-details">
+        <div><dt>Nama pemesan</dt><dd id="confirmation-name"></dd></div>
+        <div><dt>Paket</dt><dd id="confirmation-ticket"></dd></div>
+        <div><dt>Jumlah tiket</dt><dd id="confirmation-quantity"></dd></div>
+        <div class="payment-amount"><dt>Total pembayaran</dt><dd id="confirmation-total"></dd></div>
+        <div><dt>ID Pembayaran</dt><dd id="confirmation-reference"></dd></div>
+      </dl>
+
+      <button class="btn payment-primary" id="simulate-payment" type="button">Simulasikan pembayaran selesai <span>↗</span></button>
+      <p class="payment-small-note">Tombol ini hanya membuka halaman dummy. Pembayaran sungguhan tidak diproses.</p>
+    </section>
+
+    <a class="payment-text-link" id="change-payment-method" href="payment-method.html">Ganti bank atau e-wallet</a>
+  </main>
+
+  <script src="payment-flow.js"></script>
+</body>
+</html>

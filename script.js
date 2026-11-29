@@ -564,10 +564,30 @@
 
       const selected = checkout.querySelector('input[name="ticket"]:checked');
       const name = form.elements.fullname.value.trim();
-      feedback.innerHTML =
-        `<strong>Pemesanan siap diproses.</strong><br>${escapeHtml(name)}, ${escapeHtml(selected.dataset.name)} sebanyak ${quantityInput.value} tiket berhasil divalidasi. Pembayaran belum dilakukan.`;
-      feedback.className = "checkout-feedback is-success";
-      feedback.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      const paymentMethod = form.querySelector('input[name="payment"]:checked');
+      const order = {
+        name,
+        email: form.elements.email.value.trim(),
+        phone: form.elements.phone.value.trim(),
+        ticket: selected.dataset.name,
+        quantity: Number(quantityInput.value),
+        total: Number(selected.dataset.price) * Number(quantityInput.value),
+        method: paymentMethod.value,
+        reference: `CNV-${Date.now().toString(36).toUpperCase()}`,
+      };
+
+      try {
+        window.sessionStorage.setItem("cominovaPaymentOrder", JSON.stringify(order));
+      } catch (error) {
+        feedback.textContent = "Data pesanan tidak dapat disimpan di browser ini. Periksa pengaturan penyimpanan lalu coba lagi.";
+        feedback.className = "checkout-feedback";
+        console.error("Gagal menyimpan data pesanan Cominova.", error);
+        return;
+      }
+
+      window.location.href = paymentMethod.value === "qris"
+        ? "payment-confirmation.html"
+        : "payment-method.html";
     });
 
     updateSummary();

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <meta name="description" content="Halaman dummy pembayaran tiket Cominova 2027 telah selesai.">
+  <title>Pembayaran Selesai — COMINOVA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="payment-page">
+  <header class="payment-header">
+    <a href="ticket.html" aria-label="Kembali ke pemesanan tiket"><img src="img/logo.png" alt="Cominova" width="160"></a>
+    <a class="payment-back-link" href="ticket.html">Kembali ke Cominova</a>
+  </header>
+
+  <main class="payment-shell">
+    <p class="payment-eyebrow">PEMBAYARAN / 03</p>
+    <section class="payment-card completion-card" id="payment-complete">
+      <div class="completion-icon" aria-hidden="true">✓</div>
+      <p class="payment-eyebrow">CONGRATULATIONS!</p>
+      <h1>Pembayaran Diterima!</h1>
+      <p class="payment-intro">Terima kasih, <strong id="complete-name"></strong>. Pembayaran sudah diproses, silahkan cek Gmail dan WhatsApp Anda.</p>
+      <dl class="payment-order-details">
+        <div><dt>Pesanan</dt><dd id="complete-ticket"></dd></div>
+        <div><dt>Metode</dt><dd id="complete-method"></dd></div>
+        <div><dt>Total simulasi</dt><dd id="complete-total"></dd></div>
+        <div><dt>Referensi simulasi</dt><dd id="complete-reference"></dd></div>
+      </dl>
+      <a class="btn payment-primary" href="ticket.html">Kembali ke halaman tiket <span>↗</span></a>
+    </section>
+  </main>
+
+  <script src="payment-flow.js"></script>
+</body>
+</html>

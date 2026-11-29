@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <meta name="description" content="Pilih bank atau e-wallet untuk simulasi pembayaran tiket Cominova 2027.">
+  <title>Pilih Pembayaran — COMINOVA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="payment-page">
+  <header class="payment-header">
+    <a href="ticket.html" aria-label="Kembali ke pemesanan tiket"><img src="img/logo.png" alt="Cominova" width="160"></a>
+    <a class="payment-back-link" href="ticket.html#ticket-checkout">Kembali ke pemesanan</a>
+  </header>
+
+  <main class="payment-shell">
+    <p class="payment-eyebrow">PEMBAYARAN / 01</p>
+    <h1 id="method-title">Pilih metode pembayaran</h1>
+    <p class="payment-intro" id="method-description">Pilih bank atau e-wallet yang ingin digunakan.</p>
+
+    <section class="payment-card">
+      <h2 id="provider-heading">Pilih penyedia pembayaran</h2>
+      <form id="payment-method-form">
+        <fieldset class="provider-list" id="bank-options" hidden>
+          <legend class="visually-hidden">Pilih bank</legend>
+          <label class="provider-option">
+            <input type="radio" name="provider" value="BCA">
+            <span> <img src="img/bca.png" alt="BCA Logo" width="40"> </span>
+            <span><strong>BCA VIRTUAL ACCOUNT</strong><small>Virtual Account</small></span>
+            <span class="provider-indicator" aria-hidden="true"></span>
+          </label>
+          <label class="provider-option">
+            <input type="radio" name="provider" value="Mandiri">
+            <span> <img src="img/mandiri.png" alt="Mandiri Logo" width="40"> </span>
+            <span><strong>MANDIRI VIRTUAL ACCOUNT</strong><small>Virtual Account</small></span>
+            <span class="provider-indicator" aria-hidden="true"></span>
+          </label>
+        </fieldset>
+
+        <fieldset class="provider-list" id="ewallet-options" hidden>
+          <legend class="visually-hidden">Pilih e-wallet</legend>
+          <label class="provider-option">
+            <input type="radio" name="provider" value="DANA">
+            <span> <img src="img/dana.png" alt="DANA Logo" width="40"> </span>
+            <span><strong>DANA</strong><small>E-wallet</small></span>
+            <span class="provider-indicator" aria-hidden="true"></span>
+          </label>
+          <label class="provider-option">
+            <input type="radio" name="provider" value="GoPay">
+            <span> <img src="img/gopay.png" alt="GoPay Logo" width="40"> </span>
+            <span><strong>GoPay</strong><small>E-wallet</small></span>
+            <span class="provider-indicator" aria-hidden="true"></span>
+          </label>
+        </fieldset>
+
+        <p class="payment-form-error" id="provider-error" role="alert"></p>
+        <button class="btn payment-primary" type="submit">Lanjut ke konfirmasi <span>↗</span></button>
+      </form>
+    </section>
+
+    <a class="payment-text-link" href="ticket.html#ticket-checkout">Batalkan dan kembali ke tiket</a>
+  </main>
+
+  <script src="payment-flow.js"></script>
+</body>
+</html>
