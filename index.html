@@ -20,9 +20,8 @@
     <div class="preloader-ring"></div>
     <div class="preloader-inner">
       <div class="preloader-brand">
-        <span class="brand-mark preloader-mark">C<span>✳</span></span>
         <span>
-          COMI<span class="brand-light">NOVA</span>
+          <img class="preloader-logo" src="img/logo.png" alt="Cominova logo">
           <small>COMIC TRINOVA · 2027</small>
         </span>
       </div>
@@ -49,9 +48,24 @@
 
   <!-- Site Header -->
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Cominova home">
-    <img src="img/logo.png" alt="" width="200">
-    </a>
+    <div class="header-brand-group">
+      <a class="brand" href="#top" aria-label="Cominova home">
+        <img src="img/logo.png" alt="" width="200">
+      </a>
+      <button
+        class="music-toggle"
+        id="music-toggle"
+        type="button"
+        aria-label="Nyalakan backsound"
+        aria-pressed="false"
+        title="Nyalakan backsound"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 18V5l12-2v13M9 8l12-2M9 18a3 3 0 1 1-3-3c1.66 0 3 1.34 3 3Zm12-2a3 3 0 1 1-3-3c1.66 0 3 1.34 3 3Z"/>
+        </svg>
+      </button>
+      <span class="music-status" id="music-status" role="status" aria-live="polite" hidden></span>
+    </div>
 
     <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
       <i></i>
@@ -70,6 +84,7 @@
       <a class="nav-ticket" href="ticket.html">Get tickets <span>↗</span></a>
     </nav>
   </header>
+  <audio id="background-audio" src="audio/backsound.mp3" loop preload="none"></audio>
 
   <main>
     <!-- Hero Section -->
@@ -81,14 +96,15 @@
       <div class="hero-copy">
         <div class="eyebrow">
           <span class="eyebrow-line"></span>
-          INDONESIA'S CREATIVE PLAYGROUND
+          ASIAN POP CULTURE FESTIVAL, LIVE IN INDONESIA
         </div>
         <h1>
-          WHERE <em>CREATORS</em><br>
-          AND <em>OTAKUS</em> COLLIDE<span class="title-star">✳</span>
+          UNLEASH YOUR <em>CREATIVE</em><br>
+          <span style="color: #d8f36a">UNIVERSE</span>
+          <span class="title-star">✳</span>
         </h1>
         <p class="hero-lead">
-          A place where imagination gets loud. Temukan kreator, karya, dan komunitas yang membuat dunia pop culture semakin hidup.
+          Where fandoms come alive. Temukan kreator, karya eksklusif, cosplay, dan komunitas yang membuat dunia pop culture semakin seru.
         </p>
 
         <div class="hero-actions">
@@ -108,7 +124,7 @@
           </div>
           <div class="meta-divider"></div>
           <div>
-            <strong>10—19</strong>
+            <strong>10:00—19:00</strong>
             <span>WIB / DAILY</span>
           </div>
         </div>
@@ -140,18 +156,22 @@
     <!-- Category Ticker -->
     <section class="ticker" aria-label="Cominova categories">
       <div class="ticker-track">
-        <span>ARTIST ALLEY ✳</span>
-        <span>DOUJINSHI MARKET ✳</span>
-        <span>COSPLAY ✳</span>
-        <span>INDIE COMICS ✳</span>
-        <span>GAMING ZONE ✳</span>
-        <span>POP CULTURE ✳</span>
-        <span>ARTIST ALLEY ✳</span>
-        <span>DOUJINSHI MARKET ✳</span>
-        <span>COSPLAY ✳</span>
-        <span>INDIE COMICS ✳</span>
-        <span>GAMING ZONE ✳</span>
-        <span>POP CULTURE ✳</span>
+        <div class="ticker-group">
+          <span>✳ ARTIST ALLEY ✳</span>
+          <span>✳ DOUJINSHI MARKET ✳</span>
+          <span>✳ COSPLAY ✳</span>
+          <span>✳ INDIE COMICS ✳</span>
+          <span>✳ GAMING ZONE ✳</span>
+          <span>✳ POP CULTURE ✳</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>✳ ARTIST ALLEY ✳</span>
+          <span>✳ DOUJINSHI MARKET ✳</span>
+          <span>✳ COSPLAY ✳</span>
+          <span>✳ INDIE COMICS ✳</span>
+          <span>✳ GAMING ZONE ✳</span>
+          <span>✳ POP CULTURE ✳</span>
+        </div>
       </div>
     </section>
 
@@ -348,6 +368,14 @@
       <p class="catalog-note">
         Contoh circle dan kategori diambil dari sampleworks yang tampil pada website awal. Daftar peserta resmi dapat diperbarui kemudian.
       </p>
+      <a
+        class="under-link"
+        href="https://assets.comifuro.workers.dev/floormap_circle_list_CF23.pdf#page=1.00"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Lihat denah booth circle (PDF) <span>↗</span>
+      </a>
     </section>
 
     <!-- 05 / Join the Creative Market (Booth / Circle Registration) -->
@@ -402,28 +430,21 @@
 
         <div class="gallery-grid">
           <div class="gallery-tile gallery-one">
-            <span class="tile-label">01 / ILLUSTRATION</span>
-            <b>DRAW<br>YOUR<br>WORLD.</b>
-            <span class="tile-symbol">✳</span>
+            <img src="img/gambar3.png" alt="Cominova main stage illustration">
           </div>
 
           <div class="gallery-tile gallery-two">
-            <span class="tile-label">02 / COMICS</span>
-            <b>STORIES<br>LIVE HERE.</b>
-            <span class="tile-symbol">▤</span>
+            <img src="img/wcg.jpeg" alt="Karya komik Cominova">
           </div>
 
           <div class="gallery-tile gallery-three">
-            <span class="tile-label">03 / COMMUNITY</span>
-            <b>FIND<br>YOUR<br>TRIBE.</b>
-            <span class="tile-symbol">♡</span>
+            <img src="img/gambar4.png" alt="Komunitas kreator Cominova">
           </div>
 
           <div class="gallery-tile gallery-four">
-            <span class="tile-label">04 / POP CULTURE</span>
-            <b>BE<br>UNCOMMON.</b>
-            <span class="tile-symbol">✦</span>
+            <img src="img/gambar5.png" alt="Karya desain Cominova">
           </div>
+
         </div>
       </div>
     </section>
@@ -450,9 +471,9 @@
         <div class="venue-card">
           <div class="venue-graphic">
             <div class="map-grid"></div>
-            <div class="map-pin">✳</div>
-            <span class="map-label">ICE BSD CITY</span>
-            <span class="map-coord">TANGERANG · INDONESIA</span>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.7161024641487!2d106.63391602499065!3d-6.3009849936881706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fb535f152305%3A0x34406ed8b098f478!2sIndonesia%20Convention%20Exhibition%20(ICE)%20Banten!5e0!3m2!1sid!2sid!4v1795939633788!5m2!1sid!2sid
+            "referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>  
           </div>
 
           <div class="venue-details">
@@ -464,7 +485,7 @@
             <div>
               <span>DATE &amp; TIME</span>
               <strong>15—16 May 2027</strong>
-              <small>10:00—19:00 WIB · Hall 6–10 (sesuai informasi awal)</small>
+              <small>10:00—19:00 WIB · Hall 6–10</small>
             </div>
           </div>
         </div>
@@ -483,7 +504,7 @@
         <div class="contact-panel">
           <div class="contact-line">
             <span>GENERAL INQUIRIES</span>
-            <strong>Gunakan kanal kontak resmi Cominova</strong>
+            <strong>WhatsApp</strong>
           </div>
           <div class="contact-line">
             <span>EVENT DATE</span>
@@ -494,7 +515,7 @@
             <strong>ICE BSD · Tangerang</strong>
           </div>
           <a class="btn btn-lime" href="https://lyza15.github.io/Cominova/#contact">
-            Visit contact page <span>↗</span>
+            Contact Us <span>↗</span>
           </a>
         </div>
       </div>
@@ -504,10 +525,7 @@
   <!-- Site Footer -->
   <footer class="footer">
     <a class="brand footer-brand" href="#top">
-      <span class="brand-mark">C<span>✳</span></span>
-      <span>
-        COMI<span class="brand-light">NOVA</span>
-        <small>COMIC TRINOVA</small>
+     <img src="img/logo.png" alt="" width="200">
       </span>
     </a>
 

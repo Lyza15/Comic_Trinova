@@ -101,15 +101,7 @@ body.is-loading {
   display: flex;
   flex-direction: column;
   gap: 18px;
-}
 
-.preloader-brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  font: 700 22px var(--font-display);
-  letter-spacing: -0.8px;
-  line-height: 1;
 }
 
 .preloader-brand small {
@@ -118,6 +110,17 @@ body.is-loading {
   letter-spacing: 2.2px;
   color: #a9a4ba;
   margin-top: 6px;
+}
+
+.preloader-brand > span {
+  display: block;
+}
+
+.preloader-logo {
+  display: block;
+  width: min(250px, 100%);
+  height: auto;
+  margin-left: -18px;
 }
 
 .preloader-mark {
@@ -251,6 +254,78 @@ input {
   box-shadow: 0 12px 30px #0b081a38;
 }
 
+.header-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.music-toggle {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  padding: 8px;
+  border: 1px solid #ffffff35;
+  border-radius: 50%;
+  background: #ffffff08;
+  color: #c7c2d5;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.music-toggle:hover,
+.music-toggle[aria-pressed="true"] {
+  color: var(--accent-lime);
+  border-color: var(--accent-lime);
+  background: #d8f36a12;
+}
+
+.music-toggle svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.music-toggle::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 25px;
+  background: currentColor;
+  transform: rotate(-42deg);
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.music-toggle[aria-pressed="true"]::after {
+  opacity: 0;
+}
+
+.music-status:not([hidden]) {
+  position: absolute;
+  z-index: 25;
+  top: calc(100% + 10px);
+  left: 0;
+  width: max-content;
+  max-width: min(280px, 80vw);
+  padding: 10px 12px;
+  border: 1px solid #ffffff24;
+  border-radius: 5px;
+  background: var(--bg-dark-elevated);
+  color: white;
+  font-size: 11px;
+  line-height: 1.5;
+  box-shadow: 0 8px 20px #0003;
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -306,8 +381,8 @@ input {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 30px;
-  font-size: 12px;
+  gap: 28px;
+  font-size: 14px;
   font-weight: 600;
   color: #c7c2d5;
 }
@@ -334,7 +409,7 @@ input {
 }
 
 .nav-ticket span {
-  margin-left: 14px;
+  margin-left: 10px;
   display: inline-block;
   transition: transform 0.2s ease;
 }
@@ -377,7 +452,7 @@ input {
   gap: 25px;
   padding: 15px 18px;
   border-radius: 5px;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 800;
   transition: 0.2s transform, 0.2s box-shadow;
 }
@@ -650,17 +725,17 @@ input {
   position: absolute;
   color: rgb(123, 21, 255);
   right: 250px;
-  bottom: 40px;
+  bottom: 20px;
   place-content: center;
   font: 700 20px / 0.9 var(--font-display);
-    text-shadow: 3px 3px 5px rgba(125, 26, 190, 0.7);
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.7);
   animation: floatY 4.8s ease-in-out 0.6s infinite;
 }
 .art-sticker3 {
   position: absolute;
   color: #d8f36a;
   right: 510px;
-  bottom: 10px;
+  bottom: -15px;
   place-content: center;
   font: 700 20px / 0.9 var(--font-display);
     text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.7);
@@ -750,12 +825,20 @@ input {
 
 .ticker-track {
   display: flex;
+  width: max-content;
+  animation: marquee 24s linear infinite;
+  will-change: transform;
+}
+
+.ticker-group {
+  display: flex;
+  align-items: center;
   justify-content: space-around;
   gap: 42px;
   width: max-content;
-  min-width: 100%;
-  padding-right: 42px;
-  animation: marquee 24s linear infinite;
+  min-width: 100vw;
+  padding: 0 42px;
+  flex: none;
 }
 
 .ticker:hover .ticker-track {
@@ -855,11 +938,13 @@ input {
 
 .big-copy {
   font: 600 20px / 1.5 var(--font-display);
+  text-align: justify;
   letter-spacing: -0.5px;
 }
 
 .about-text p:not(.big-copy) {
-  font-size: 13px;
+  font-size: 15px;
+  text-align: justify;
   line-height: 1.8;
   color: var(--text-muted);
 }
@@ -867,9 +952,9 @@ input {
 .under-link {
   display: inline-block;
   margin-top: 18px;
-  border-bottom: 1px solid var(--accent-purple);
+  border-bottom: 2px solid var(--accent-purple);
   padding-bottom: 8px;
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 800;
 }
 
@@ -915,7 +1000,7 @@ input {
 }
 
 .feature-number {
-  font-size: 9px;
+  font-size: 15px;
   font-weight: 800;
   opacity: 0.55;
 }
@@ -968,7 +1053,7 @@ input {
 
 .day-tab small {
   display: block;
-  font: 600 8px var(--font-sans);
+  font: 600 20px var(--font-sans);
   letter-spacing: 1.2px;
   margin-top: 5px;
 }
@@ -1005,17 +1090,17 @@ input {
 }
 
 .event-time {
-  font: 700 12px var(--font-display);
+  font: 700 19px var(--font-display);
   color: var(--accent-lime);
 }
 
 .event-info h3 {
-  font: 700 15px var(--font-display);
+  font: 700 20px var(--font-display);
   margin: 0 0 6px;
 }
 
 .event-info p {
-  font-size: 11px;
+  font-size: 15px;
   color: #a9a4b6;
   margin: 0;
   line-height: 1.6;
@@ -1855,19 +1940,19 @@ input {
 }
 
 .circle-meta small {
-  font-size: 8px;
+  font-size: 13px;
   letter-spacing: 1.3px;
   color: var(--accent-purple-deep);
   font-weight: 800;
 }
 
 .circle-meta h3 {
-  font: 700 16px var(--font-display);
+  font: 700 25px var(--font-display);
   margin: 7px 0;
 }
 
 .circle-meta p {
-  font-size: 10px;
+  font-size: 13px;
   color: #817b8a;
   margin: 0;
 }
@@ -2197,6 +2282,14 @@ input {
   color: var(--text-dark);
 }
 
+.gallery-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .gallery-one {
   grid-row: span 2;
   background: linear-gradient(140deg, #b39bf2, var(--accent-purple-deep));
@@ -2266,12 +2359,21 @@ input {
 }
 
 .venue-graphic {
-  height: 235px;
+  width: 100%;
+  aspect-ratio: 16 / 9;
   background: var(--bg-dark-elevated);
   position: relative;
-  display: grid;
-  place-items: center;
   overflow: hidden;
+  border: 7px solid #211c3b;
+  border-radius: 7px 7px 0 0;
+}
+
+.venue-graphic iframe {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .map-grid {
@@ -2282,37 +2384,6 @@ input {
     linear-gradient(90deg, #ffffff12 1px, transparent 1px);
   background-size: 35px 35px;
   transform: rotate(-12deg) scale(1.3);
-}
-
-.map-pin {
-  width: 72px;
-  height: 72px;
-  border-radius: 50% 50% 50% 10%;
-  transform: rotate(-45deg);
-  background: var(--accent-lime);
-  color: var(--text-dark);
-  display: grid;
-  place-items: center;
-  font-size: 30px;
-  box-shadow: 0 0 0 14px #d8f36a25, 0 0 0 30px #d8f36a12;
-}
-
-.map-label {
-  position: absolute;
-  bottom: 22px;
-  left: 25px;
-  color: white;
-  font: 700 12px var(--font-display);
-  letter-spacing: 2px;
-}
-
-.map-coord {
-  position: absolute;
-  bottom: 23px;
-  right: 25px;
-  color: var(--text-light-muted);
-  font-size: 8px;
-  letter-spacing: 1.5px;
 }
 
 .venue-details {
@@ -2330,18 +2401,18 @@ input {
 
 .venue-details span,
 .contact-line span {
-  font-size: 8px;
+  font-size: 13px;
   letter-spacing: 1.4px;
   color: #9a8ac9;
   font-weight: 800;
 }
 
 .venue-details strong {
-  font: 700 13px var(--font-display);
+  font: 700 15px var(--font-display);
 }
 
 .venue-details small {
-  font-size: 10px;
+  font-size: 15px;
   line-height: 1.6;
   color: var(--text-muted);
 }
@@ -2368,7 +2439,7 @@ input {
 .contact-section > div > div > p:last-child {
   max-width: 340px;
   color: var(--text-light-muted);
-  font-size: 13px;
+  font-size: 20px;
   line-height: 1.8;
 }
 
@@ -2387,7 +2458,7 @@ input {
 }
 
 .contact-line strong {
-  font: 600 14px var(--font-display);
+  font: 600 25px var(--font-display);
 }
 
 .contact-panel .btn {
@@ -2410,7 +2481,7 @@ input {
 .footer > p {
   justify-self: end;
   color: #938da4;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.7;
 }
 
@@ -2423,7 +2494,7 @@ input {
   justify-content: space-between;
   gap: 15px;
   color: #777187;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 
@@ -2607,6 +2678,11 @@ input {
 
   .ticker-track {
     justify-content: flex-start;
+  }
+
+  .ticker-group {
+    justify-content: flex-start;
+    gap: 30px;
   }
 
   .section {

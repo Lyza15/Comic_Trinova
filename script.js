@@ -120,9 +120,9 @@
     { 
       name: "Phoenix Gramedia", 
       type: "Illustration", 
-      work: "Artbook, Manga, Goods", 
+      work: "Novel Books, Manga, Goods", 
       mark: "PG",
-      image: "img/phoenix-gramedia.png",
+      image: "img/phoenixgramedia.jpeg",
     },
     { 
       name: "Yumekawaya", 
@@ -448,6 +448,45 @@
   }
 
   /* ========================================================================
+     Background Music Toggle
+     ======================================================================== */
+
+  function initBackgroundMusic() {
+    const audio = document.querySelector("#background-audio");
+    const toggle = document.querySelector("#music-toggle");
+    const status = document.querySelector("#music-status");
+
+    if (!audio || !toggle || !status) return;
+
+    function setPlayingState(isPlaying) {
+      const label = isPlaying ? "Matikan backsound" : "Nyalakan backsound";
+      toggle.setAttribute("aria-pressed", String(isPlaying));
+      toggle.setAttribute("aria-label", label);
+      toggle.title = label;
+    }
+
+    toggle.addEventListener("click", async () => {
+      status.hidden = true;
+
+      if (!audio.paused) {
+        audio.pause();
+        setPlayingState(false);
+        return;
+      }
+
+      try {
+        await audio.play();
+        setPlayingState(true);
+      } catch (error) {
+        setPlayingState(false);
+        status.textContent = "Audio belum tersedia. Tambahkan file audio/backsound.mp3.";
+        status.hidden = false;
+        console.error("Gagal memutar backsound Cominova.", error);
+      }
+    });
+  }
+
+  /* ========================================================================
      Registration Form (Client-Side Validation & Integration Notice)
      ======================================================================== */
 
@@ -544,6 +583,7 @@
   initSchedule();
   initCircles();
   initMobileNav();
+  initBackgroundMusic();
   initRegistrationForm();
   initTicketCheckout();
 })();

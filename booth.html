@@ -10,7 +10,28 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="is-loading">
+  <!-- Loading Screen -->
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Memuat halaman Cominova">
+    <div class="preloader-noise"></div>
+    <div class="preloader-ring"></div>
+    <div class="preloader-inner">
+      <div class="preloader-brand">
+        <span>
+          <img class="preloader-logo" src="img/logo.png" alt="Cominova logo">
+          <small>COMIC TRINOVA · 2027</small>
+        </span>
+      </div>
+      <p class="preloader-tagline">ENTERING THE CREATIVE UNIVERSE</p>
+      <div class="preloader-track" aria-hidden="true">
+        <div class="preloader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-meta">
+        <span>VOL. 01 // ICE BSD</span>
+        <span class="preloader-percent" id="preloader-percent">0%</span>
+      </div>
+    </div>
+  </div>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <div class="announcement">
