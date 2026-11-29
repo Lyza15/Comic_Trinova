@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <meta name="description" content="Pembelian tiket Cominova 2027. Pilih paket kunjungan dan pesan tiketmu.">
+  <title>Beli Tiket — COMINOVA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("has-motion");</script>
+</head>
+<body class="is-loading ticket-page">
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Memuat pembelian tiket">
+    <div class="preloader-noise"></div>
+    <div class="preloader-ring"></div>
+    <div class="preloader-inner">
+      <div class="preloader-brand">
+        <span class="brand-mark preloader-mark">C<span>✳</span></span>
+        <span>COMI<span class="brand-light">NOVA</span><small>COMIC TRINOVA · 2027</small></span>
+      </div>
+      <p class="preloader-tagline">PREPARING YOUR ACCESS</p>
+      <div class="preloader-track" aria-hidden="true"><div class="preloader-bar" id="preloader-bar"></div></div>
+      <div class="preloader-meta"><span>VOL. 01 // ICE BSD</span><span class="preloader-percent" id="preloader-percent">0%</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="announcement">
+    <span class="live-dot"></span>
+    TICKET COUNTER IS OPEN
+    <span class="announcement-date">15—16 MAY 2027 · ICE BSD</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Cominova home">
+      <img src="img/logo.png" alt="" width="200">
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+      <i></i><i></i>
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html#about">About</a>
+      <a href="index.html#events">What's on</a>
+      <a href="index.html#circles">Circles</a>
+      <a href="index.html#register">Daftar Booth</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#venue">Venue</a>
+      <a class="nav-ticket" href="#ticket-checkout">Get tickets <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ticket-hero">
+      <div class="ticket-hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>TICKET ACCESS / 2027</p>
+        <h1>GET IN.<br><em>CHOOSE YOUR</em><br>EXPERIENCE.</h1>
+      </div>
+      <div class="ticket-hero-meta">
+        <span>ICE BSD</span>
+        <strong>15—16 MAY</strong>
+        <span>10.00—19.00 WIB</span>
+      </div>
+    </section>
+
+    <section class="ticket-checkout" id="ticket-checkout">
+      <div class="checkout-layout">
+        <div class="checkout-options">
+          <div class="checkout-heading">
+            <div>
+              <span class="section-number">01</span>
+              <h2>Pilih tiketmu</h2>
+            </div>
+            <p>Semua paket sudah termasuk akses area pameran.</p>
+          </div>
+
+          <div class="ticket-options">
+            <label class="ticket-option">
+              <input type="radio" name="ticket" value="saturday" data-name="1-Day Pass (Saturday)" data-price="45000">
+              <span class="option-check"></span>
+              <span class="option-copy">
+                <small>ONE DAY EXPLORER · SATURDAY</small>
+                <strong>1-Day Pass (Saturday)</strong>
+                <span>Akses Sabtu, 15 Mei 2027</span>
+              </span>
+              <span class="option-price">Rp 45.000<small>/orang</small></span>
+            </label>
+
+            <label class="ticket-option">
+              <input type="radio" name="ticket" value="sunday" data-name="1-Day Pass (Sunday)" data-price="45000">
+              <span class="option-check"></span>
+              <span class="option-copy">
+                <small>ONE DAY EXPLORER · SUNDAY</small>
+                <strong>1-Day Pass (Sunday)</strong>
+                <span>Akses Minggu, 16 Mei 2027</span>
+              </span>
+              <span class="option-price">Rp 45.000<small>/orang</small></span>
+            </label>
+
+            <label class="ticket-option featured-option">
+              <input type="radio" name="ticket" value="2day" data-name="2-Day Pass" data-price="75000" checked>
+              <span class="option-check"></span>
+              <span class="option-copy">
+                <small>THE FULL EXPERIENCE · BEST VALUE</small>
+                <strong>2-Day Pass</strong>
+                <span>Akses dua hari + priority entry</span>
+              </span>
+              <span class="option-price">Rp 75.000<small>/orang</small></span>
+            </label>
+
+          </div>
+
+          <div class="quantity-row">
+            <div>
+              <span class="field-label">Jumlah tiket</span>
+              <small>Maksimum 10 tiket per transaksi</small>
+            </div>
+            <div class="quantity-control">
+              <button type="button" id="quantity-minus" aria-label="Kurangi jumlah tiket">−</button>
+              <input id="ticket-quantity" type="number" value="1" min="1" max="10" aria-label="Jumlah tiket">
+              <button type="button" id="quantity-plus" aria-label="Tambah jumlah tiket">+</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="order-summary">
+          <div class="summary-heading">
+            <span>YOUR ACCESS</span>
+            <span>02</span>
+          </div>
+          <div class="summary-event">
+            <span>COMINOVA 2027</span>
+            <strong>ICE BSD</strong>
+            <small>15—16 Mei 2027</small>
+          </div>
+          <dl class="summary-list">
+            <div><dt>Paket</dt><dd id="summary-ticket">2-Day Pass</dd></div>
+            <div><dt>Jumlah</dt><dd id="summary-quantity">1 tiket</dd></div>
+            <div><dt>Harga/tiket</dt><dd id="summary-price">Rp 75.000</dd></div>
+          </dl>
+          <div class="summary-total">
+            <span>Total pembayaran</span>
+            <strong id="summary-total">Rp 75.000</strong>
+          </div>
+        </aside>
+      </div>
+
+      <form class="checkout-form" id="checkout-form">
+        <div class="checkout-heading form-title">
+          <div><span class="section-number">03</span><h2>Data pembeli</h2></div>
+          <p>Tiket akan dikirim ke email yang kamu masukkan.</p>
+        </div>
+
+        <div class="checkout-fields">
+          <label>Nama lengkap<input type="text" name="fullname" required maxlength="80" placeholder="Nama lengkap"></label>
+          <label>Email<input type="email" name="email" required placeholder="nama@email.com"></label>
+          <label>Nomor WhatsApp<input type="tel" name="phone" required placeholder="08xxxxxxxxxx"></label>
+        </div>
+
+        <fieldset class="payment-methods">
+          <legend>Metode pembayaran</legend>
+          <label><input type="radio" name="payment" value="qris" checked><span>QRIS</span></label>
+          <label><input type="radio" name="payment" value="bank"><span>Virtual Account</span></label>
+          <label><input type="radio" name="payment" value="card"><span>Kartu</span></label>
+        </fieldset>
+
+        <label class="terms-check">
+          <input type="checkbox" required>
+          <span>Saya telah membaca dan menyetujui syarat pembelian tiket.</span>
+        </label>
+
+        <button class="btn checkout-submit" type="submit">Lanjutkan pemesanan <span>↗</span></button>
+        <p class="checkout-feedback" id="checkout-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark">C<span>✳</span></span>
+      <span>COMI<span class="brand-light">NOVA</span><small>COMIC TRINOVA</small></span>
+    </a>
+    <p>Make your own universe.<br>See you in the creative playground.</p>
+    <div class="footer-bottom">
+      <span>© 2027 COMINOVA · COMIC TRINOVA</span>
+      <a href="#top">BACK TO TOP ↑</a>
+      <span>MADE FOR CREATORS, BY CREATORS.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <title>Daftar Booth — COMINOVA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="announcement">
+    <span class="live-dot"></span>
+    CREATOR APPLICATION IS OPEN
+    <span class="announcement-date">15—16 MAY 2027 · ICE BSD</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html" aria-label="Cominova home">
+      <img src="img/logo.png" alt="" width="200">
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+      <i></i><i></i>
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html#about">About</a>
+      <a href="index.html#events">What's on</a>
+      <a href="index.html#tickets">Tickets</a>
+      <a href="index.html#circles">Circles</a>
+      <a href="index.html#booth">Booth Registration</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#venue">Venue</a>
+      <a class="nav-ticket" href="ticket.html">Get tickets <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ticket-hero booth-hero">
+      <div class="ticket-hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>CREATOR APPLICATION / 2027</p>
+        <h1>BRING YOUR<br><em>CIRCLE</em><br>TO LIFE.</h1>
+      </div>
+      <div class="ticket-hero-meta">
+        <span>CREATIVE MARKET</span>
+        <strong>15—16 MAY</strong>
+        <span>ICE BSD, TANGERANG</span>
+      </div>
+    </section>
+
+    <section class="ticket-checkout booth-registration">
+      <div class="booth-intro">
+        <div>
+          <span class="section-number">01 / OVERVIEW</span>
+          <h2>Jadikan karyamu<br><em>bagian dari Cominova.</em></h2>
+        </div>
+        <p>
+          Formulir ini ditujukan untuk kreator independen, circle, dan brand yang ingin menjual atau memamerkan karya di Creative Market. Lengkapi informasi agar tim Cominova dapat menilai kecocokan format booth dan menghubungi kamu untuk tahap berikutnya.
+        </p>
+      </div>
+      <div class="register-layout booth-layout">
+        <aside class="register-aside">
+          <h3>BUAT KARYAMU<br>LEBIH DIKENAL.</h3>
+          <div class="register-facts">
+            <div><span>EVENT</span><strong>15—16 May 2027</strong></div>
+            <div><span>PENDAFTARAN DIBUKA</span><strong>1 April 2027</strong></div>
+            <div><span>PENDAFTARAN DITUTUP</span><strong>13 May 2027</strong></div>
+            <div><span>LOKASI</span><strong>ICE BSD, Tangerang Selatan</strong></div>
+            <div><span>BIAYA BOOTH</span><strong>Mulai dari Rp. 500.000</strong></div>
+            <div><span>OPEN FOR</span><strong>Artist · Circle · Indie Brand</strong></div>
+          </div>
+        </aside>
+        <form class="registration-form" id="registration-form">
+          <div class="form-heading">
+            <span>CREATOR APPLICATION</span>
+          </div>
+
+          <div class="form-row">
+            <label>Nama circle / brand<input name="circle" required maxlength="80" placeholder="Contoh: Your Circle Name"></label>
+            <label>Nama penanggung jawab<input name="person" required maxlength="80" placeholder="Nama lengkap"></label>
+          </div>
+
+          <div class="form-row">
+            <label>Email aktif<input type="email" name="email" required placeholder="nama@email.com"></label>
+            <label>Nomor WhatsApp<input type="tel" name="phone" required placeholder="08xxxxxxxxxx"></label>
+          </div>
+
+          <div class="form-row">
+            <label>Kategori karya
+              <select name="category" required>
+                <option value="">Pilih kategori</option>
+                <option>Illustration / Fanart</option>
+                <option>Original Art / Character</option>
+                <option>Doujinshi / Comic / Zine</option>
+                <option>Merchandise / Goods</option>
+                <option>Craft / Handmade</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Jenis booth yang diminati
+              <select name="booth" required>
+                <option value="">Pilih jenis booth</option>
+                <option>Single Circle</option>
+                <option>Shared / Joint Circle</option>
+                <option>Brand / Community Booth</option>
+                <option>Belum tahu, ingin konsultasi</option>
+              </select>
+            </label>
+          </div>
+
+          <label>Portofolio / media sosial<input name="portfolio" type="url" placeholder="https://instagram.com/username"></label>
+          <label>Ceritakan karya atau produk circle-mu
+            <textarea name="description" rows="4" required maxlength="700" placeholder="Jenis karya, produk yang dijual, dan informasi singkat circle..."></textarea>
+          </label>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>Saya menyatakan informasi yang diberikan benar dan bersedia dihubungi oleh tim Cominova terkait pendaftaran booth/circle.</span>
+          </label>
+
+          <button class="btn btn-dark submit-registration" type="submit">Kirim pendaftaran awal <span>↗</span></button>
+          <p class="form-disclaimer">Form ini merupakan rancangan antarmuka. Pengiriman data belum tersambung ke server.</p>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-mark">C<span>✳</span></span>
+      <span>COMI<span class="brand-light">NOVA</span><small>COMIC TRINOVA</small></span>
+    </a>
+    <p>Make your own universe.<br>See you in the creative playground.</p>
+    <div class="footer-bottom">
+      <span>© 2027 COMINOVA · COMIC TRINOVA</span>
+      <a href="#top">BACK TO TOP ↑</a>
+      <span>MADE FOR CREATORS, BY CREATORS.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
