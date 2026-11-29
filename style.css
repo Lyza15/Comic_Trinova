@@ -2636,44 +2636,119 @@ input {
   }
 
   .hero {
-    min-height: 720px;
-    padding: 75px 7vw 90px;
+    min-height: 880px;
+    padding: 55px 7vw 360px;
     align-items: flex-start;
   }
 
+  .hero-copy {
+    width: 100%;
+    max-width: none;
+  }
+
   .hero h1 {
-    font-size: clamp(54px, 14vw, 78px);
-    letter-spacing: -4px;
+    font-size: clamp(46px, 13.5vw, 62px);
+    line-height: 0.98;
+    letter-spacing: -3.5px;
   }
 
   .hero-lead {
-    font-size: 13px;
-    max-width: 340px;
+    max-width: 100%;
+    font-size: 14px;
   }
 
-  .hero-art {
-    top: 365px;
-    right: 4%;
-    transform: scale(0.62);
-    transform-origin: top right;
-    opacity: 0.8;
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 14px 18px;
+  }
+
+  .hero-actions .btn {
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+
+  .hero-actions .text-link {
+    font-size: 13px;
   }
 
   .hero-meta {
-    margin-top: 38px;
-    gap: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .hero-meta div:not(.meta-divider) {
+    min-width: 0;
+    padding: 10px 8px;
+    border-radius: 6px;
+    background: #ffffff0d;
+  }
+
+  .hero-meta .meta-divider {
+    display: none;
   }
 
   .hero-meta strong {
-    font-size: 14px;
+    font-size: 13px;
   }
 
   .hero-meta span {
     font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+
+  .hero-art {
+    top: auto;
+    right: 0;
+    bottom: 28px;
+    left: 0;
+    width: 100%;
+    height: clamp(250px, 74vw, 330px);
+    transform: none;
+    opacity: 0.95;
+  }
+
+  .hero-art .art-ring,
+  .hero-art .art-sun,
+  .hero-art .art-orb,
+  .hero-art .hero-sticker {
+    display: none;
+  }
+
+  .hero-char {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .character {
+    bottom: 0;
+    width: 46%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .char1 {
+    right: auto;
+    left: -3%;
+  }
+
+  .char2 {
+    right: auto;
+    left: 27%;
+  }
+
+  .char3 {
+    right: auto;
+    left: 57%;
   }
 
   .hero-bottom {
-    bottom: 20px;
+    display: none;
   }
 
   .ticker-track {
