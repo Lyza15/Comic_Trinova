@@ -1895,14 +1895,14 @@ input {
 .register-callout-wrap {
   position: relative;
   min-width: 0;
-  margin-top: clamp(-300px, -100vw, -2px);
+  margin-top: clamp(-200px, -50vw, -2px);
 }
 
 .register-chibi {
   position: relative;
   z-index: 2;
   display: block;
-  width: min(100%, 700px);
+  width: min(100%, 500px);
   height: auto;
   object-fit: contain;
   margin: 0 auto;
